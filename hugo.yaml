@@ -43,7 +43,7 @@ menu:
   main: 
     - identifier: About
       name: About  
-      url: /about   
+      url: /About   
     - identifier: blog
       name: Blog
       url: /posts
