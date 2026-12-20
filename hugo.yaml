@@ -11,7 +11,7 @@ params:
   dateformNumTime: "2006-01-02 15:04"
 
   # Subtitle for home
-  homeSubtitle: "A simple and beautiful blog"
+  homeSubtitle: "The documentatation of my IT journey"
 
   # Set to true to hide the links to other posts
   disableReadOtherPosts: false
@@ -27,7 +27,7 @@ params:
   images: []
 
   logo:
-    logoText: "hello friend ng"
+    logoText: "The Trishell Lab"
     logoHomeLink: "/"
 
   # Show the copyright line in the footer

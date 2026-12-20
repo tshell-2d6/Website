@@ -1,0 +1,8 @@
+{{- $src := .Get "src" -}}
+{{- $width := .Get "width" | default "400" -}}
+{{- with resources.Get $src -}}
+{{- $img := .Resize (printf "%sx" $width) -}}
+<img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Get "alt" }}" class="{{ $.Get "position" | default "left" }}" style="height: auto;" />
+{{- else -}}
+{{- errorf "asset-image: %q not found in assets/ (%s)" $src $.Position -}}
+{{- end -}}
