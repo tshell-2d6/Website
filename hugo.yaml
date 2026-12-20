@@ -2,7 +2,7 @@ baseURL: https://trishell2d6.com/
 languageCode: en-us
 title: Tshell_2d6
 theme: hello-friend-ng
-copyright: "© Tristan Shelley"
+copyright: "© Tshell_2d6"
 
 params:
   dateform: "Jan 2, 2006"
