@@ -52,3 +52,6 @@ menu:
       name: Child
       url: /parent/child
       parent: parent
+      identifier: About
+      url: /about
+      name: About
