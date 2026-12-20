@@ -2,7 +2,7 @@
 {{- $width := .Get "width" | default "400" -}}
 {{- with resources.Get $src -}}
 {{- $img := .Resize (printf "%sx" $width) -}}
-<img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Get "alt" }}" class="{{ $.Get "position" | default "center" }}" style="height: auto;" />
+<img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Get "alt" }}" class="{{ $.Get "position" | default "centre" }}" style="height: auto;" />
 {{- else -}}
 {{- errorf "asset-image: %q not found in assets/ (%s)" $src $.Position -}}
 {{- end -}}
