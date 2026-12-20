@@ -1,6 +1,6 @@
 baseURL: https://trishell2d6.com/
 languageCode: en-us
-title: My New Hugo Site
+title: Tshell_2d6
 theme: hello-friend-ng
 copyright: "© Tristan Shelley"
 
@@ -40,7 +40,10 @@ taxonomies:
   series: series
 
 menu:
-  main:
+  main: 
+    - identifier: About
+      name: About  
+      url: /about   
     - identifier: blog
       name: Blog
       url: /posts
@@ -52,6 +55,4 @@ menu:
       name: Child
       url: /parent/child
       parent: parent
-      identifier: About
-      url: /about
-      name: About
+  
