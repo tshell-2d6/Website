@@ -1,7 +1,7 @@
 baseURL: https://trishell2d6.com/
 locale: en-us
 title: Tshell_2d6
-theme: hello-friend-ng
+theme: Dart-Sass
 copyright: "© Tshell_2d6"
 
 params:
