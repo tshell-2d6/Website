@@ -21,7 +21,7 @@ params:
     
 
   # Subtitle for home
-  homeSubtitle: "The documentatation of my IT journey"
+  homeSubtitle: "IT instruction with a focus and goal of being a Cybersecurity pro"
 
   # Set to true to hide the links to other posts
   disableReadOtherPosts: false
