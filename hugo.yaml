@@ -9,6 +9,18 @@ params:
   dateformShort: "Jan 2"
   dateformNum: "2006-01-02"
   dateformNumTime: "2006-01-02 15:04"
+  social:
+    - name: github
+      url: https://github.com/tshell-2d6
+    - name: linkedin
+      url: https://www.linkedin.com/in/tristanshelley/
+    - name: instagram
+      url: https://www.instagram.com/tshell_2d6/
+    - name: TikTok
+      url: https://tiktok.com/@tshell_2d6
+    - name: discord
+      url: https://discord.gg/VxcTjy5edf
+    
 
   # Subtitle for home
   homeSubtitle: "The documentatation of my IT journey"
@@ -45,11 +57,12 @@ menu:
   main: 
     - identifier: About
       name: About  
-      url: /about/   
-    - identifier: blog
-      name: Blog
-      url: /posts
+      url: /about/
     - identifier: Resume
       name: Resume
       url: /resume
+    - identifier: blog
+      name: Blog
+      url: /posts
+
   
