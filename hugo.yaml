@@ -26,6 +26,8 @@ params:
   keywords: "homepage, blog"
   images: []
 
+  portrait: { path: "/images/logo.jpeg", alt: "Tshell_2d6 logo", maxWidth: "150px" }
+
   logo:
     logoText: "The Trishell Lab"
     logoHomeLink: "/"
