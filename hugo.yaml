@@ -32,6 +32,7 @@ params:
 
   # Show the copyright line in the footer
   footer:
+    Resume: /resume 
     copyright: true
 
 taxonomies:
