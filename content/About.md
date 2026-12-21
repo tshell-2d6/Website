@@ -7,4 +7,4 @@ centerTitle: true
 
 ## Hi There {style="justify-content: center; text-align: center;"}
 
-Welcome to my lab. My name is Tristan.
+Welcome to the. My name is Tristan or tshell-2d6. I currently work in the customer service space, while currently pursuing a career change to IT with Cyber being the ultimate goal; more specifically, a red team penetration tester.
