@@ -32,7 +32,6 @@ params:
 
   # Show the copyright line in the footer
   footer:
-    Resume: /resume 
     copyright: true
 
 taxonomies:
@@ -48,12 +47,7 @@ menu:
     - identifier: blog
       name: Blog
       url: /posts
-    - identifier: parent
-      name: Parent
-      url: /parent
-      hasChildren: true
-    - identifier: child
-      name: Child
-      url: /parent/child
-      parent: parent
+    - identifier: Resume
+      name: Resume
+      url: /resume
   

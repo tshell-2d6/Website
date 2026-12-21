@@ -7,4 +7,6 @@ centerTitle: true
 
 ## Hi There {style="justify-content: center; text-align: center;"}
 
-Welcome to the lab. My name is Tristan or tshell-2d6. I currently work in the customer service space, while currently pursuing a career change to IT with Cyber being the ultimate goal; more specifically, a red team penetration tester.
+Welcome to the lab. My name is Tristan or tshell-2d6. I currently work in the customer service space, while currently pursuing a career change to IT with Cyber being the ultimate goal; more specifically, a red team penetration tester. I'm also a published blog author on my current job's website, focusing more recently on Technology and Security topics. You can find my profile [here](https://www.richlandlibrary.com/our-team/tristan-shelley). 
+
+Outside of work, I'm a nerd for anything fantasy, hanging out with friends playing D&D, cooking, and being apart of a group to work on for tech projects. I haven't had the chance for the last one yet, but I hope to soon. 
