@@ -3,7 +3,7 @@ title: "About me"
 centerTitle: true
 ---
 
-{{< asset-image src="images/TS4.JPG" alt="Portrait of Tristan" width="400" position="center" >}}
+{{< asset-image src="images/TS4.JPG" alt="Portrait of Tristan" width="300" position="center" >}}
 
 ## Hi There {style="justify-content: center; text-align: center;"}
 
