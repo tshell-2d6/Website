@@ -1,5 +1,5 @@
 ---
-title = "Why I Built a Website"
+title = "first-blog"
 description = "The story of how and why I built a website"
 date = 2026-12-22
 author = Tshell-2d6
