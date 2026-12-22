@@ -5,4 +5,8 @@ date: 2026-12-22
 author: Tshell-2d6
 ---
 
-So, here I am writing my 1st blog post on my brand new website. Why am I doing this and why is it important to me?
+So, here I am writing my 1st blog post on my brand new website. Why am I doing this and why is it important to me? 
+
+For starters, as an aspiring IT professional, I saw a few things how a website can be a great boost for a security portfolio. The bonus for a blog because I am already a published blog author for my current job. However, with those blog I am somewhat limited in the material I can discuss. Whereas here, I have no limitations except for the ones that I set myself. I don't know how often I will post on here, but it will vary depending on the topic of the blog at hand. 
+
+Secondly, I wanted to have a way to build a community with people in the tech space. To bring people together who have a common interest, and to possibly work together on several projects. I have several projects that I work on within my lab, and am building real-world IT skills on top of that. From troubleshooting to security and even networking, I try to cover the whole ordeal. While I consider myself relatively new to the space still, I know the core basics to get started with experimenting. 
