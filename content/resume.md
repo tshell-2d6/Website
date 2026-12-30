@@ -2,7 +2,7 @@
 title: "Resume"
 centerTitle: true
 ---
-## Summary
+## Summary {style="justify-content: center; text-align: center;"}
 CompTIA Security+ certified IT professional with hands-on experience in help desk support, end-user troubleshooting, and Active Directory in a fast-paced public-service environment. Builds on that foundation with home-lab work in virtualization and networking, packet analysis with Wireshark and tcpdump, and SIEM and log analysis training through the Google and IBM cybersecurity programs. Currently pursuing CompTIA Network+, CySA+, and Cisco CCNA. Seeking a role in IT support, network administration, or security analysis where I can apply my troubleshooting, monitoring, and incident-response skills while adding measurable value to the team.
 ## Technical Skills
 - **Security & Monitoring:** SIEM & log analysis, Suricata IDS, network traffic analysis (Wireshark, tcpdump), threat hunting, threat intelligence, incident response & reporting, OSINT
@@ -11,11 +11,12 @@ CompTIA Security+ certified IT professional with hands-on experience in help des
 - **Systems & Virtualization:** Active Directory, Proxmox, VirtualBox
 - **Operating Systems:** Windows 11, macOS, Ubuntu, Red Hat Enterprise Linux, Kali Linux
 - **Programming & Scripting:** Python, SQL, HTML, CSS, JavaScript
-## Education
+
+## Education {style="justify-content: center; text-align: center;"}
 B.A. Information Science 08/2020 – 05/2023 
 
 University of South Carolina, Columbia, SC
-## Certifications
+## Certifications {style="justify-content: center; text-align: center;"}
 
 ---
 | Certificate | Completion date |
@@ -32,7 +33,7 @@ University of South Carolina, Columbia, SC
 
 ---
 
-## Professional Experience
+## Professional Experience {style="justify-content: center; text-align: center;"}
 **Customer Service Specialist**	07/2023 – Present
 
 Richland Library, Columbia, SC
@@ -54,7 +55,7 @@ South Caroliniana Library, Columbia, SC
 Richland Library, Columbia, SC
 - Assisted patrons with locating and checking out materials and supported the summer feeding program by distributing 25 meal bags per day to community members in need.
 
-## My Projects 
+## My Projects {style="justify-content: center; text-align: center;"}
 
 [Home Lab](https://github.com/tshell-26/home-lab-setup) 	
 - Designed and built a small home lab by combining Windows and Linux endpoints.
