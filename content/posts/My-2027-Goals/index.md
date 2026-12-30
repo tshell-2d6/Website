@@ -1,7 +1,7 @@
 ---
 title: "My Goals for 2027"
 description: "A Look Back at 2026, and Goals for 2027"
-date: 2026-12-31
+date: 2026-12-30
 author: Tshell-2d6
 ---
 2026 is almost over, and now is the time where try to create goals for ourselves for the new year. Some of us want to get in better shape, while others want to be more organized throughout their day-to-day lives. For me, those things would be nice. However, when looking at the bigger picture, I've got other things in mind. 
