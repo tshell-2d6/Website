@@ -3,7 +3,7 @@ title: "Resume"
 centerTitle: true
 ---
 ## Summary
-Customer-facing IT professional with hands-on help desk, end-user troubleshooting, and Active Directory experience in a fast-paced public-service environment. CompTIA Security+ certified with Google and IBM cybersecurity credentials. Seeking to grow technical support skills while adding measurable value to an IT team. 
+CompTIA Security+ certified IT professional with hands-on experience in help desk support, end-user troubleshooting, and Active Directory in a fast-paced public-service environment. Builds on that foundation with home-lab work in virtualization and networking, packet analysis with Wireshark and tcpdump, and SIEM and log analysis training through the Google and IBM cybersecurity programs. Currently pursuing CompTIA Network+, CySA+, and Cisco CCNA. Seeking a role in IT support, network administration, or security analysis where I can apply my troubleshooting, monitoring, and incident-response skills while adding measurable value to the team.
 ## Technical Skills
 - **Help Desk & Support:** Active Directory, MFA & password resets, end-user troubleshooting, ticketing / service-desk workflows, remote support, hardware & peripheral support 
 - **Operating Systems:** Windows 11, macOS, Ubuntu, Red Hat Enterprise Linux, Kali Linux 
