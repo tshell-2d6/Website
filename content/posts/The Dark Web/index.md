@@ -30,7 +30,8 @@ Tor can easily be downloaded and opened from any device (Windows, Mac, iOS, and 
 
   1. **Use a Virtual Private Network (VPN)**: Connecting to a VPN encrypts and hides your internet traffic so that no one can access, and changes the location your device. This hides the traffic that shows you using the Tor Browser.
   2. **Use Tor within a Virtual Machine (VM)**: As opposed to using my main machine to access Tor, I first open a VM to use Tor within an isolated environment that is separate from my main machine. In my lab, I have 2 computers, 1 Windows and 1 Linux. I use my Linux computer and launch a VM within that computer and then open Tor to access it.
-**(optional) Tails OS**: [Tails OS](https://tails.net/about/index.en.html)* is an Operating System that hides any traffic while you use Tor, and leaves no trace by erasing everything when your done. Now, the way to use tails is different than using a VM, because it runs from a USB stick. You can download it onto a USB, plug it into any computer, boot into the BIOS and change the settings to boot from the flash drive. When you're done, restart the computer and unplug the USB.
+
+  **(optional) Tails OS**: [Tails OS](https://tails.net/about/index.en.html)* is an Operating System that hides any traffic while you use Tor, and leaves no trace by erasing everything when your done. Now, the way to use   tails is different than using a VM, because it runs from a USB stick. You can download it onto a USB, plug it into any computer, boot into the BIOS and change the settings to boot from the flash drive. When you're done,    restart the computer and unplug the USB.
 
 *Note: I personally have not tried this method. Please use with caution and read the documentation if you have any issues.
 
