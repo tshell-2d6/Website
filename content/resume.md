@@ -5,9 +5,11 @@ centerTitle: true
 ## Summary
 CompTIA Security+ certified IT professional with hands-on experience in help desk support, end-user troubleshooting, and Active Directory in a fast-paced public-service environment. Builds on that foundation with home-lab work in virtualization and networking, packet analysis with Wireshark and tcpdump, and SIEM and log analysis training through the Google and IBM cybersecurity programs. Currently pursuing CompTIA Network+, CySA+, and Cisco CCNA. Seeking a role in IT support, network administration, or security analysis where I can apply my troubleshooting, monitoring, and incident-response skills while adding measurable value to the team.
 ## Technical Skills
-- **Help Desk & Support:** Active Directory, MFA & password resets, end-user troubleshooting, ticketing / service-desk workflows, remote support, hardware & peripheral support 
-- **Operating Systems:** Windows 11, macOS, Ubuntu, Red Hat Enterprise Linux, Kali Linux 
-- **Tools & Networking:** Wireshark, VirtualBox, Proxmox, basic network troubleshooting 
+- **Security & Monitoring:** SIEM & log analysis, Suricata IDS, network traffic analysis (Wireshark, tcpdump), threat hunting, threat intelligence, incident response & reporting, OSINT
+- **Networking:** Switching & virtual networking, subnetting & VLAN concepts, DNS (Pi-hole), basic routing, network troubleshooting
+- **Help Desk & Support:** End-user troubleshooting, MFA & password resets, ticketing / service-desk workflows, remote support, hardware & peripheral support
+- **Systems & Virtualization:** Active Directory, Proxmox, VirtualBox
+- **Operating Systems:** Windows 11, macOS, Ubuntu, Red Hat Enterprise Linux, Kali Linux
 - **Programming & Scripting:** Python, SQL, HTML, CSS, JavaScript
 ## Education
 B.A. Information Science 08/2020 – 05/2023 
