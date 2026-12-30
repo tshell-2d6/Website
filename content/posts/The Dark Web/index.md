@@ -33,7 +33,7 @@ Tor can easily be downloaded and opened from any device (Windows, Mac, iOS, and 
 
   **(optional) Tails OS**: [Tails OS](https://tails.net/about/index.en.html)* is an Operating System that hides any traffic while you use Tor, and leaves no trace by erasing everything when your done. Now, the way to use   tails is different than using a VM, because it runs from a USB stick. You can download it onto a USB, plug it into any computer, boot into the BIOS and change the settings to boot from the flash drive. When you're done,    restart the computer and unplug the USB.
 
-*Note: I personally have not tried this method. Please use with caution and read the documentation if you have any issues.
+*Note: I personally have not tried this method. Please use with caution and read the documentation if you have any issues.*
 
 While the Dark Web has a reputation for being scary, it does have a bit of a bad wrap. Like everything, there is a good and bad method of using it. As a hacker, I find it interesting that these tools exist and how they work. We have a legal right to keeping our information private, but sometimes our security comes with a price. While Tor can be used for evil and nefarious purposes, it also can be used to keep our information private. That's not a bad thing to want. I only ask that you use caution when using Tor. It's ok to venture around and explore, but use it at your own risk.  
     
