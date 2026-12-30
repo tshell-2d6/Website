@@ -16,15 +16,21 @@ B.A. Information Science 08/2020 – 05/2023
 
 University of South Carolina, Columbia, SC
 ## Certifications
-- Google Cybersecurity Professional	11/2025
-- IBM Cybersecurity Analyst Professional	12/2025
-- CompTIA Security+	04/2026
-- Microsoft Azure Fundamentals (AZ-900)	In Progress
-- AWS Cloud Practitioner	In Progress
-- CompTIA Network+	In Progress
-- ZSecurity OSINT Professional	In Progress
-- Cisco CCNA	In Progress
-- CompTIA CySA+	In Progress
+
+---
+| Certificate | Completion date |
+|---|---|
+|Google Cybersecurity Professional|11/2025|
+|IBM Cybersecurity Analyst Professional|12/2025|
+|CompTIA Security+|04/2026|
+|Microsoft Azure Fundamentals (AZ-900)|In Progress|
+|AWS Cloud Practitioner|In Progress|
+|CompTIA Network+|In Progress|
+|ZSecurity OSINT Professional|In Progress|
+|Cisco CCNA|In Progress|
+|CompTIA CySA+|In Progress|
+
+---
 
 ## Professional Experience
 **Customer Service Specialist**	07/2023 – Present
