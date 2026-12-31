@@ -4,20 +4,26 @@ centerTitle: true
 ---
 ## Summary {style="justify-content: center; text-align: center;"}
 CompTIA Security+ certified IT professional with hands-on experience in help desk support, end-user troubleshooting, and Active Directory in a fast-paced public-service environment. Builds on that foundation with home-lab work in virtualization and networking, packet analysis with Wireshark and tcpdump, and SIEM and log analysis training through the Google and IBM cybersecurity programs. Currently pursuing CompTIA Network+, CySA+, and Cisco CCNA. Seeking a role in IT support, network administration, or security analysis where I can apply my troubleshooting, monitoring, and incident-response skills while adding measurable value to the team.
+
 ## Technical Skills {style="justify-content: center; text-align: center;"}
-- **Security & Monitoring:** SIEM & log analysis, Suricata IDS, network traffic analysis (Wireshark, tcpdump), threat hunting, threat intelligence, incident response & reporting, OSINT
-- **Networking:** Switching & virtual networking, subnetting & VLAN concepts, DNS (Pi-hole), basic routing, network troubleshooting
-- **Help Desk & Support:** End-user troubleshooting, MFA & password resets, ticketing / service-desk workflows, remote support, hardware & peripheral support
-- **Systems & Virtualization:** Active Directory, Proxmox, VirtualBox
-- **Operating Systems:** Windows 11, macOS, Ubuntu, Red Hat Enterprise Linux, Kali Linux
-- **Programming & Scripting:** Python, SQL, HTML, CSS, JavaScript
+---
+| Skills | Tools |
+|---|---|
+| **Security & Monitoring** | SIEM & log analysis, Suricata IDS, network traffic analysis (Wireshark, tcpdump), threat hunting, threat intelligence, incident response & reporting, OSINT|
+|**Networking** | Switching & virtual networking, subnetting & VLAN concepts, DNS (Pi-hole), basic routing, network troubleshooting|
+|**Help Desk & Support** | End-user troubleshooting, MFA & password resets, ticketing / service-desk workflows, remote support, hardware & peripheral support|
+|**Systems & Virtualization** | Active Directory, Proxmox, VirtualBox|
+|**Operating Systems** | Windows 11, macOS, Ubuntu, Red Hat Enterprise Linux, Kali Linux|
+|**Programming & Scripting** | Python, SQL, HTML, CSS, JavaScript|
+
+---
 
 ## Education {style="justify-content: center; text-align: center;"}
-B.A. Information Science 08/2020 – 05/2023 
-
-University of South Carolina, Columbia, SC
+---
+| Degree | School | Dates |
+|---|---|---|
+|B.A. Information Science | University of South Carolina, Columbia, SC | 08/2020 – 05/2023|
 ## Certifications {style="justify-content: center; text-align: center;"}
-
 ---
 | Certificate | Completion date |
 |---|---|
@@ -56,25 +62,12 @@ Richland Library, Columbia, SC
 - Assisted patrons with locating and checking out materials and supported the summer feeding program by distributing 25 meal bags per day to community members in need.
 
 ## My Projects {style="justify-content: center; text-align: center;"}
-
-[Home Lab](https://github.com/tshell-26/home-lab-setup) 	
-- Designed and built a small home lab by combining Windows and Linux endpoints.
-- Combined network switches between all devices within my home network, and segment devices from each other by using VLAN support.
-- Deployed a network appliance with a pfSense firewall to better secure my LAN and WAN and create private IP subnets for the devices in my lab.  
-
-[Virtualization](https://github.com/tshell-26/Virtualization-lab)
-- Integrated a Type II (VirtualBox) hypervisor and Docker on my Linux and Windows endpoints, a Type I (Proxmox) hypervisor on a separate server.
-- Created VMs to practice and test networking practices with Linux machines, security practices with a Wazuh SIEM and Suricata IDS/IPS, and OSINT practices.
-- Used Docker containers to learn how different they are from VMs, and how to use different tools for self-hosting within the containers.  
-
-[Active Directory](https://github.com/tshell-26/active-directory-lab/settings)
-- Installed a Windows Server 2022 Virtual Machine and installed Active Directory Domain Services (AD DS).
-- Used the Server Manager within the VM to access AD DS for adding users and groups, Group Policy Objects (GPOs) for security rules, and user password resets.
-- Used a ServiceDesk Simulator to go through the procedures of using AD DS in a business environment.
-
-[SIEM Configuration](https://github.com/tshell-26/wazuh-suricata-wiki) 
-- Installed a Wazuh SIEM dashboard within an Ubuntu VM, and deployed agents for my Windows and Linux endpoints within my lab environment.
-- Integrated a Suricata IDS/IPS within the dashboard to capture traffic logs from the deployed agents for any malicious software.
-- Enrolled in Splunk training to compare the two interfaces, and learn how to use a the Splunk SIEM dashboard and database when trial ended.  
+---
+| Lab | Description |
+|---|---|
+|[Home Lab](https://github.com/tshell-26/home-lab-setup) | Designed and built a small home lab by combining Windows and Linux endpoints with network switches segmenting all devices with VLAN support. Deployed a network appliance with a pfSense firewall to better secure my LAN and WAN and create private IP subnets for the devices in my lab.| 
+|[Virtualization](https://github.com/tshell-26/Virtualization-lab) | Integrated a Type II (VirtualBox) hypervisor and Type I (Proxmox) hypervisor on a separate server to create VMs for testing network, hacking, and OSINT practices. Integrated Docker on my Linux and Windows endpoints  to learn how different they are from VMs, and how to use different tools for self-hosting within the containers.|
+|[Active Directory](https://github.com/tshell-26/active-directory-lab/settings) | Installed a Windows Server 2022 Virtual Machine and installed Active Directory Domain Services (AD DS) Server Manager within the VM for adding users and groups, Group Policy Objects (GPOs) for security rules, and user password resets. Used a ServiceDesk Simulator to go through the procedures of using AD DS in a business environment.|
+|[SIEM Configuration](https://github.com/tshell-26/wazuh-suricata-wiki) | Installed a Wazuh SIEM dashboard within my linux endpoint, and deployed agents for my Windows and Linux endpoints within my lab environment. Integrated a Suricata IDS/IPS within the dashboard to capture traffic logs from the deployed agents for any malicious software.  
 
 **See a more in-depth layout of all my projects on my [GitHub](https://github.com/tshell-2d6)**
