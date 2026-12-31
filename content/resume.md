@@ -77,4 +77,4 @@ Richland Library, Columbia, SC
 - Integrated a Suricata IDS/IPS within the dashboard to capture traffic logs from the deployed agents for any malicious software.
 - Enrolled in Splunk training to compare the two interfaces, and learn how to use a the Splunk SIEM dashboard and database when trial ended.  
 
-**See a more in-depth layout of all my projects on my [github](https://github.com/tshell-2d6)**
+**See a more in-depth layout of all my projects on my [GitHub](https://github.com/tshell-2d6)**
