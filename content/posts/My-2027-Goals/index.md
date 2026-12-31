@@ -26,6 +26,7 @@ Building this website and starting a blog is just the start. I also want to buil
 ## Secret Project
 Those who know me well probably might already know what this is. I'm not going to disclose what it is at this time, because I want to document this work in another way. Not to mention that it is a touchy subject with some people, and could possibly put a target on my back. I know that sounds like I'm doing something illegal but I can say that it is not. Plus, I don't have it all fully worked out yet. Stay tuned for any updates. Some things I have to keep secret if you know what I mean.
 
+## Summary
 These 5 goals are a lot to live up to, but I am currently in a groove and a streak of commitment in regards to improving my technology knowledge. At this rate, I have no idea how exciting it's going to be by the end of the year. There's still a lot of work to be done and I say to bring it on. I'd say to you all with your goals to challenge yourself and stay committed. I know it may be hard, but we can do this if we really want to. Don't think about getting to the end of the year, but instead get to the end of the day. If you ever feel like quitting, which we will. don't quit right now. Quit tomorrow, and keep quitting tomorrow. 
 
 Happy New Year and I wish you all the best for 2027!
