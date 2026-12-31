@@ -29,4 +29,4 @@ Those who know me well probably might already know what this is. I'm not going t
 ## Summary
 These 5 goals are a lot to live up to, but I am currently in a groove and a streak of commitment in regards to improving my technology knowledge. At this rate, I have no idea how exciting it's going to be by the end of the year. There's still a lot of work to be done and I say to bring it on. I'd say to you all with your goals to challenge yourself and stay committed. I know it may be hard, but we can do this if we really want to. Don't think about getting to the end of the year, but instead get to the end of the day. If you ever feel like quitting, which we will. don't quit right now. Quit tomorrow, and keep quitting tomorrow. 
 
-Happy New Year and I wish you all the best for 2027!
+**Happy New Year and I wish you all the best for 2027!**
